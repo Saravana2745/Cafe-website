@@ -11,9 +11,7 @@ import { HttpClient, HttpClientModule } from '@angular/common/http';
   imports: [CommonModule, FormsModule, HttpClientModule]
 })
 export class CartComponent implements OnInit {
-sanitizePhone() {
-throw new Error('Method not implemented.');
-}
+
   taxRate = 0.05; // 5% tax
 
   // For checkout form
@@ -57,6 +55,9 @@ throw new Error('Method not implemented.');
   checkout() {
     this.showCheckoutForm = true;
   }
+  sanitizePhone() {
+throw new Error('Method not implemented.');
+}
 
   // Confirm order after user enters details
   confirmCheckout() {
